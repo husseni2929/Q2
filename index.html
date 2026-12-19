@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Q | Growth Engine</title>
+<link rel="icon" href="data:,">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@200;300;400;600&family=Montserrat:wght@200;300;400;600&display=swap" rel="stylesheet">
@@ -50,6 +51,8 @@ h2.p{color:var(--purple)}
 .vm .wrap{display:grid;grid-template-columns:1.1fr .9fr;max-width:none;margin:0}
 .vm .t{padding:clamp(4rem,8vw,7rem) clamp(1.4rem,6vw,6rem)}
 .vm h2{font-size:clamp(1.7rem,3vw,2.4rem);font-weight:400;margin-bottom:.6rem}
+.vm h2.mission{margin-top:2.4rem}
+.q-hidden-svg{position:absolute;width:0;height:0}
 .vm img{width:100%;height:100%;object-fit:cover;min-height:340px}
 /* services intro */
 .svc{background:#f3f2f0;color:#1b1b22;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:2rem;min-height:70vh;overflow:hidden}
@@ -333,7 +336,7 @@ nav ul{gap:.4rem}nav{gap:.4rem}
 </style>
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<svg class="q-hidden-svg" aria-hidden="true"><defs>
 <radialGradient id="g" cx="35%" cy="28%" r="80%"><stop offset="0" stop-color="#c06bff"/><stop offset=".45" stop-color="#6a0dd1"/><stop offset="1" stop-color="#14052e"/></radialGradient>
 <symbol id="q" viewBox="0 0 100 100"><circle cx="50" cy="50" r="48" fill="url(#g)"/><circle cx="48" cy="46" r="22" fill="none" stroke="#f1eff5" stroke-width="2.2"/><path d="M54 57l17 19" stroke="#f1eff5" stroke-width="2.2" stroke-linecap="round"/></symbol>
 </defs></svg>
@@ -370,7 +373,7 @@ nav ul{gap:.4rem}nav{gap:.4rem}
 <div class="t">
 <h2>Our Vision</h2>
 <p>To become the leading technology and marketing partner for ambitious businesses, driving professional and sustainable digital transformation across the region.</p>
-<h2 style="margin-top:2.4rem">Our Mission</h2>
+<h2 class="mission">Our Mission</h2>
 <p>To empower our clients with advanced technology solutions and effective marketing strategies built on innovation and analytics.</p>
 </div>
 <div class="fx fxv"><div class="tn"><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="hz"></span><div class="pt2"><b style="--x:14%;--d:0s"></b><b style="--x:30%;--d:1.2s"></b><b style="--x:46%;--d:2.4s"></b><b style="--x:62%;--d:.6s"></b><b style="--x:78%;--d:1.8s"></b><b style="--x:90%;--d:3s"></b></div><svg class="qv" viewBox="0 0 100 100" role="img" aria-label="Q"><use href="#q"/></svg></div>
@@ -456,8 +459,8 @@ nav ul{gap:.4rem}nav{gap:.4rem}
 <svg viewBox="0 0 100 100" role="img" aria-label="Q"><use href="#q"/></svg>
 <h2>Let’s Build What’s Next ...</h2>
 <p>Saudi Arabia, Riyadh, Al-Shamisi</p>
-<p><a href="tel:+966500051679">+966 50 005 1679</a> &nbsp;|&nbsp; <a href="tel:+966547161774">+966 54 716 1774</a></p>
-<a class="btn" href="#signup" data-su>Sign up</a><a class="btn ghost" href="tel:+966500051679">Call us</a>
+<p><a href="tel:+966500051679">+966&nbsp;50&nbsp;005&nbsp;1679</a> &nbsp;|&nbsp; <a href="tel:+966547161774">+966&nbsp;54&nbsp;716&nbsp;1774</a></p>
+<a class="btn" href="#signup" data-su>Sign up</a><a class="btn ghost" href="tel:+966500051679">Call&nbsp;us</a>
 </section>
 <footer>© 2026 Q — Growth Engine ...</footer>
 <script>
@@ -480,10 +483,10 @@ addEventListener('scroll',on,{passive:true});on();
 <button class="x" type="button" aria-label="Close">×</button>
 <div class="hd"><h3 id="su-t"><b>Sign</b> Up</h3><p>Tell us about your business and we’ll get back to you shortly.</p></div>
 <form autocomplete="on">
-<label>FULL NAME *<input name="name" required autocomplete="name"></label>
+<label>FULL NAME *<input name="name" type="text" required autocomplete="name"></label>
 <label>EMAIL *<input name="email" type="email" required autocomplete="email"></label>
 <label>PHONE *<input name="phone" type="tel" required autocomplete="tel"></label>
-<label>COMPANY<input name="company" autocomplete="organization"></label>
+<label>COMPANY<input name="company" type="text" autocomplete="organization"></label>
 <label class="full">SERVICE YOU NEED<select name="service"><option>Creative Design</option><option>Web Design + Development</option><option>Mobile Apps</option><option>Digital Marketing</option><option>Not sure yet</option></select></label>
 <label class="full">MESSAGE<textarea name="msg"></textarea></label>
 <button class="go" type="submit">SEND REQUEST</button>
