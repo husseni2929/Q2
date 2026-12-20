@@ -4,7 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Q | Growth Engine</title>
-<link rel="icon" href="data:,">
+<meta name="claude:search" content="Company website for Q, a technology and marketing company in Riyadh. Browse services (creative design, web design and development, mobile apps, digital marketing and AI solutions), build a custom AI agent, see the work portfolio and contact the team on WhatsApp. Dark purple design with animated scenes, in English and Arabic.">
+<meta name="description" content="Q | Growth Engine: technology and marketing solutions, creative design, web and mobile development, digital marketing and AI. Riyadh, Saudi Arabia.">
+<meta property="og:title" content="Q | Growth Engine"><meta property="og:description" content="Technology and marketing solutions: design, web, mobile, digital marketing and AI.">
+<meta property="og:type" content="website"><meta name="theme-color" content="#050507">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%236a0dd1'/%3E%3Ccircle cx='48' cy='46' r='22' fill='none' stroke='%23f1eff5' stroke-width='4'/%3E%3Cpath d='M54 57l17 19' stroke='%23f1eff5' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@200;300;400;600&family=Montserrat:wght@200;300;400;600&display=swap" rel="stylesheet">
@@ -107,7 +111,7 @@ dialog.su[open]{animation:pop .45s cubic-bezier(.2,.8,.2,1)}
 .su.done form,.su.done .hd{display:none}.su.done .ok{display:block}
 @media(max-width:520px){.su form{grid-template-columns:1fr}}
 /* motion + polish */
-.bar{position:fixed;top:0;left:0;right:0;height:3px;z-index:30;background:linear-gradient(90deg,var(--purple),var(--violet));transform-origin:0 50%;transform:scaleX(0)}
+.pbar{position:fixed;top:0;left:0;right:0;height:3px;z-index:30;background:linear-gradient(90deg,var(--purple),var(--violet));transform-origin:0 50%;transform:scaleX(0)}
 nav{transition:background .4s,backdrop-filter .4s,padding .4s}
 nav.scrolled{background:#050507d9;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:0 1px 0 #ffffff14}
 nav ul a{position:relative;padding:.3rem 0}
@@ -358,20 +362,20 @@ nav ul{gap:.4rem}nav{gap:.4rem}
 .wk-cta button,.empty button{font:inherit;font-size:.85rem;letter-spacing:.06em;color:#fff;background:var(--purple);border:0;border-radius:99px;padding:.85rem 2rem;cursor:pointer;transition:transform .3s,box-shadow .3s;margin-top:1rem}
 .wk-cta button:hover,.empty button:hover{transform:translateY(-2px);box-shadow:0 8px 28px #7a14d980}
 .pv{position:relative;aspect-ratio:16/10;overflow:hidden}.pv i{position:absolute;display:block}
-.c0{background:linear-gradient(135deg,#7a14d9,#ff7ad9)}.c1{background:linear-gradient(135deg,#1b0a40,#6a0dd1)}.c2{background:linear-gradient(135deg,#0b0818,#4a0fa8)}.c3{background:linear-gradient(135deg,#06030f,#7a14d9)}
-.c0 i:nth-child(1){left:27%;top:27%;width:46%;aspect-ratio:1;background:radial-gradient(circle at 30% 30%,#ffffffcc,#ffffff30);animation:morph 6s ease-in-out infinite}
-.c0 i:nth-child(2){right:12%;top:16%;width:11%;aspect-ratio:1;border-radius:50%;background:#fff6;animation:float 4s ease-in-out infinite}
-.c0 i:nth-child(3){left:12%;bottom:16%;width:18%;height:3px;border-radius:2px;background:#fff9}
+.pv.c0{background:linear-gradient(135deg,#7a14d9,#ff7ad9)}.pv.c1{background:linear-gradient(135deg,#1b0a40,#6a0dd1)}.pv.c2{background:linear-gradient(135deg,#0b0818,#4a0fa8)}.pv.c3{background:linear-gradient(135deg,#06030f,#7a14d9)}
+.pv.c0 i:nth-child(1){left:27%;top:27%;width:46%;aspect-ratio:1;background:radial-gradient(circle at 30% 30%,#ffffffcc,#ffffff30);animation:morph 6s ease-in-out infinite}
+.pv.c0 i:nth-child(2){right:12%;top:16%;width:11%;aspect-ratio:1;border-radius:50%;background:#fff6;animation:float 4s ease-in-out infinite}
+.pv.c0 i:nth-child(3){left:12%;bottom:16%;width:18%;height:3px;border-radius:2px;background:#fff9}
 @keyframes morph{0%,100%{border-radius:50%}50%{border-radius:32% 68% 58% 42%/48% 38% 62% 52%;transform:rotate(25deg)}}
-.c1 i:nth-child(1){left:10%;top:14%;width:80%;height:8px;border-radius:4px;background:#fffa;transform-origin:0 50%;animation:build 5s ease-out infinite}
-.c1 i:nth-child(2){left:10%;top:30%;width:50%;height:6px;border-radius:3px;background:#fff6;transform-origin:0 50%;animation:build 5s .3s ease-out infinite}
-.c1 i:nth-child(3){left:10%;top:48%;width:37%;height:40%;border-radius:8px;background:#ffffff26;animation:rise2 5s ease-out infinite}
-.c1 i:nth-child(4){right:10%;top:48%;width:37%;height:40%;border-radius:8px;background:#fff3;animation:rise2 5s .3s ease-out infinite}
-.c2 i:nth-child(1){left:37%;top:12%;width:26%;height:76%;border:2px solid #fffa;border-radius:12px;animation:float 5s ease-in-out infinite}
-.c2 i:nth-child(2){left:42%;top:24%;width:16%;height:6px;border-radius:3px;background:#fff9}
-.c2 i:nth-child(3){left:42%;top:36%;width:16%;height:32%;border-radius:6px;background:#ffffff40;animation:rise2 4s ease-out infinite}
-.c3 i{bottom:14%;width:12%;border-radius:6px 6px 0 0;background:linear-gradient(#fffc,#fff3);transform-origin:50% 100%;animation:grow 5s ease-out infinite}
-.c3 i:nth-child(1){left:14%;height:28%}.c3 i:nth-child(2){left:34%;height:42%;animation-delay:.25s}.c3 i:nth-child(3){left:54%;height:58%;animation-delay:.5s}.c3 i:nth-child(4){left:74%;height:74%;animation-delay:.75s}
+.pv.c1 i:nth-child(1){left:10%;top:14%;width:80%;height:8px;border-radius:4px;background:#fffa;transform-origin:0 50%;animation:build 5s ease-out infinite}
+.pv.c1 i:nth-child(2){left:10%;top:30%;width:50%;height:6px;border-radius:3px;background:#fff6;transform-origin:0 50%;animation:build 5s .3s ease-out infinite}
+.pv.c1 i:nth-child(3){left:10%;top:48%;width:37%;height:40%;border-radius:8px;background:#ffffff26;animation:rise2 5s ease-out infinite}
+.pv.c1 i:nth-child(4){right:10%;top:48%;width:37%;height:40%;border-radius:8px;background:#fff3;animation:rise2 5s .3s ease-out infinite}
+.pv.c2 i:nth-child(1){left:37%;top:12%;width:26%;height:76%;border:2px solid #fffa;border-radius:12px;animation:float 5s ease-in-out infinite}
+.pv.c2 i:nth-child(2){left:42%;top:24%;width:16%;height:6px;border-radius:3px;background:#fff9}
+.pv.c2 i:nth-child(3){left:42%;top:36%;width:16%;height:32%;border-radius:6px;background:#ffffff40;animation:rise2 4s ease-out infinite}
+.pv.c3 i{bottom:14%;width:12%;border-radius:6px 6px 0 0;background:linear-gradient(#fffc,#fff3);transform-origin:50% 100%;animation:grow 5s ease-out infinite}
+.pv.c3 i:nth-child(1){left:14%;height:28%}.c3 i:nth-child(2){left:34%;height:42%;animation-delay:.25s}.c3 i:nth-child(3){left:54%;height:58%;animation-delay:.5s}.c3 i:nth-child(4){left:74%;height:74%;animation-delay:.75s}
 dialog.su .pv{margin:0}.su .pb{padding:1.3rem 1.8rem 1.8rem}.su .pb p{color:#d4cfe6;font-size:.9rem;max-width:none}.su .pb .go{display:block;width:100%;margin-top:1.3rem}
 
 /* clients */
@@ -384,12 +388,12 @@ dialog.su .pv{margin:0}.su .pb{padding:1.3rem 1.8rem 1.8rem}.su .pb p{color:#d4c
 .mq.b .trk{animation-direction:reverse;animation-duration:46s}
 .mq:hover .trk{animation-play-state:paused}
 @keyframes mq{to{transform:translateX(-50%)}}
-.lg{flex:none;width:190px;height:78px;margin-right:1.2rem;display:grid;place-items:center;border:1px solid #7a14d933;border-radius:16px;background:var(--white);color:var(--muted);transition:border-color .3s,transform .3s,box-shadow .3s}
-.lg:hover{border-color:var(--purple);transform:translateY(-3px);box-shadow:0 14px 30px -16px #7a14d9aa}
-.lg img{max-width:70%;max-height:60%;filter:grayscale(1);opacity:.75;transition:filter .3s,opacity .3s}.lg:hover img{filter:none;opacity:1}
+.clients .lg{flex:none;width:190px;height:78px;margin-right:1.2rem;display:grid;place-items:center;border:1px solid #7a14d933;border-radius:16px;background:var(--white);color:var(--muted);transition:border-color .3s,transform .3s,box-shadow .3s}
+.clients .lg:hover{border-color:var(--purple);transform:translateY(-3px);box-shadow:0 14px 30px -16px #7a14d9aa}
+.clients .lg img{max-width:70%;max-height:60%;filter:grayscale(1);opacity:.75;transition:filter .3s,opacity .3s}.clients .lg:hover img{filter:none;opacity:1}
 .ph2{display:flex;align-items:center;gap:.6rem;font-size:.68rem;letter-spacing:.18em}
 .ph2 b{width:22px;height:22px;border-radius:7px;background:linear-gradient(135deg,#b36bff,#5b1bd1);opacity:.75}
-@media(max-width:520px){.lg{width:150px;height:64px}}
+@media(max-width:520px){.clients .lg{width:150px;height:64px}}
 
 /* assistant + whatsapp */
 .contact a.btn.wapp{background:#25d366;color:#052b14;font-weight:600}
@@ -408,9 +412,9 @@ dialog.su .pv{margin:0}.su .pb{padding:1.3rem 1.8rem 1.8rem}.su .pb p{color:#d4c
 .ch svg{width:34px;height:34px;flex:none}.ch b{display:block;font-weight:600;font-size:.95rem}.ch small{font-size:.7rem;color:#d4cfe6}
 .cx{margin-inline-start:auto;width:40px;height:40px;background:none;border:0;color:#fff;font-size:1.7rem;line-height:1;cursor:pointer}
 .clog{flex:1;overflow:auto;padding:1rem;display:flex;flex-direction:column;gap:.6rem}
-.m{max-width:88%;padding:.6rem .85rem;border-radius:14px;font-size:.86rem;line-height:1.65;white-space:pre-line;animation:cin .35s both}
-.m.b{background:#ffffff14;align-self:flex-start;border-end-start-radius:4px}
-.m.u{background:var(--purple);align-self:flex-end;border-end-end-radius:4px}
+.clog .m{max-width:88%;padding:.6rem .85rem;border-radius:14px;font-size:.86rem;line-height:1.65;white-space:pre-line;animation:cin .35s both}
+.clog .m.b{background:#ffffff14;align-self:flex-start;border-end-start-radius:4px}
+.clog .m.u{background:var(--purple);align-self:flex-end;border-end-end-radius:4px}
 .typ{display:flex;gap:4px;padding:.85rem .9rem;background:#ffffff14;border-radius:14px;align-self:flex-start}
 .typ i{width:6px;height:6px;border-radius:50%;background:#fffa;animation:dotb 1s infinite}.typ i:nth-child(2){animation-delay:.15s}.typ i:nth-child(3){animation-delay:.3s}
 @keyframes dotb{50%{transform:translateY(-4px);opacity:.4}}
@@ -423,6 +427,99 @@ dialog.su .pv{margin:0}.su .pb{padding:1.3rem 1.8rem 1.8rem}.su .pb p{color:#d4c
 .cf button{flex:none;width:42px;height:42px;border-radius:50%;border:0;background:var(--purple);color:#fff;cursor:pointer}[dir=rtl] .cf button{transform:scaleX(-1)}
 nav.open ~ .fab,nav.open ~ .chat,nav.open ~ .nudge{display:none}
 @media(max-width:520px){.chat{inset-inline:.7rem;width:auto;height:min(78vh,580px);height:min(78dvh,580px)}.nudge{inset-inline-end:4.6rem}}
+
+/* ai */
+.ai{background:radial-gradient(60% 55% at 85% 10%,#3d0a7a99,transparent 70%),#07060d;color:#fff;overflow:hidden}
+.ai h2 em{color:var(--violet)}.ai p{color:#d8d6e2}
+.fx6 .nn{transform-box:fill-box;transform-origin:center;animation:pulseb 2.4s ease-in-out infinite;animation-delay:var(--d)}
+.fx6 .rt{transform-origin:200px 200px;animation:spin 45s linear infinite}
+.fx6 .c1{left:0;top:10%}.fx6 .c2{right:0;top:22%;animation-delay:.8s}.fx6 .c3{right:4%;bottom:12%;animation-delay:1.6s}.fx6 .c4{left:2%;bottom:20%;animation-delay:2.4s}
+.aic{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;margin-top:3.5rem}
+.ac{position:relative;overflow:hidden;padding:1.8rem;border-radius:20px;background:#ffffff0a;border:1px solid #ffffff1c;transition:transform .35s,border-color .35s,box-shadow .35s}
+.ac::before{content:"";position:absolute;inset:0 0 auto 0;height:2px;background:linear-gradient(90deg,transparent,#b36bff,transparent);transform:translateX(-100%);animation:sheen 5s ease-in-out infinite}
+.ac:hover{transform:translateY(-6px);border-color:var(--violet);box-shadow:0 24px 50px -22px #7a14d9bb}
+.ac .ic{display:grid;place-items:center;width:46px;height:46px;border-radius:14px;margin-bottom:1rem;background:linear-gradient(135deg,#9a3cff,#4a0fa8);font-size:.9rem;font-weight:600}
+.ac h3{margin:0 0 1rem;font-weight:300;font-size:1.5rem}
+.ac ul{list-style:none;margin:0;padding:0}.ac li{position:relative;padding:.45rem 0;padding-inline-start:1.3rem;color:#d8d6e2;font-size:.92rem;line-height:1.7}
+.ac li::before{content:"";position:absolute;inset-inline-start:0;top:1rem;width:.5rem;height:.5rem;border-radius:50%;background:var(--violet)}
+.aif{margin-top:2.4rem;text-align:center}.aif p{margin:0 auto 1.2rem;max-width:60ch}
+.aibtn{display:inline-block;background:var(--purple);color:#fff;text-decoration:none;font-size:.85rem;letter-spacing:.06em;padding:.85rem 2.2rem;border-radius:99px;transition:transform .3s,box-shadow .3s}
+.aibtn:hover{transform:translateY(-2px);box-shadow:0 8px 28px #7a14d980}
+@media(max-width:820px){.aic{grid-template-columns:1fr}}
+
+/* ai v2 */
+.ai::before{content:"";position:absolute;left:-180px;top:34%;width:540px;height:540px;border-radius:50%;background:radial-gradient(circle,#7a14d966,transparent 70%);animation:float 9s ease-in-out infinite;pointer-events:none}
+.ai .wrap{position:relative;z-index:1}
+.ai h2{font-size:clamp(2.6rem,6vw,4.8rem)}
+.bdg{display:inline-block;margin-bottom:1.2rem;padding:.4rem 1rem;border-radius:99px;font-size:.7rem;letter-spacing:.16em;background:linear-gradient(90deg,#7a14d9,#b36bff);box-shadow:0 0 30px #7a14d988}
+.tease{display:inline-flex;align-items:center;gap:.6rem;margin-top:1.5rem;padding:.6rem 1.3rem;border-radius:99px;border:1px solid #b36bff77;background:#7a14d922;color:#fff;text-decoration:none;font-size:.78rem;letter-spacing:.12em;animation:rise 1.4s .6s ease-out both;transition:background .3s,transform .3s}
+.tease:hover{background:#7a14d966;transform:translateY(-2px)}
+.tease .dot{width:8px;height:8px;border-radius:50%;background:#b36bff;box-shadow:0 0 12px #b36bff;animation:pulseb 2s ease-in-out infinite}
+.dm{margin-top:4.5rem}.dmh h3,.prw h3{margin:0 0 .5rem;font-weight:300;font-size:clamp(1.6rem,3vw,2.2rem)}.dmh p{margin:0 0 1.6rem}
+.tabs{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.tb{font:inherit;font-size:.78rem;line-height:1;color:#fff;background:#ffffff0f;border:1px solid #ffffff26;border-radius:99px;padding:.75rem 1.2rem;cursor:pointer;transition:background .3s,border-color .3s}
+.tb:hover{border-color:var(--violet)}.tb.on{background:var(--purple);border-color:var(--purple)}
+.stage{min-height:340px;padding:clamp(1rem,3vw,2rem);border-radius:22px;border:1px solid #ffffff1c;background:linear-gradient(135deg,#ffffff0d,#7a14d91a);display:grid;place-items:center;overflow:hidden}
+.pn2{display:none;width:100%;max-width:560px}.pn2.on{display:block;animation:cin .6s both}
+.cw{display:flex;flex-direction:column;gap:.7rem;padding:1rem;border-radius:18px;background:#0b0818cc;border:1px solid #ffffff22}
+.chd{display:flex;align-items:center;gap:.6rem;padding-bottom:.7rem;border-bottom:1px solid #ffffff1a}.chd svg{width:28px;height:28px}.chd i{margin-inline-start:auto;width:9px;height:9px;border-radius:50%;background:#25d366;box-shadow:0 0 10px #25d366}
+.bu{max-width:82%;padding:.6rem .9rem;border-radius:14px;font-size:.86rem;line-height:1.6;background:#ffffff14;align-self:flex-start;opacity:0;animation:bub 14s ease-out infinite;animation-delay:calc(var(--i)*1.7s)}
+.bu.u{background:var(--purple);align-self:flex-end}
+@keyframes bub{0%{opacity:0;transform:translateY(12px)}5%,78%{opacity:1;transform:none}90%,100%{opacity:0}}
+.an{width:100%;height:auto;display:block}.an .al{stroke-dasharray:1;animation:draw 6s ease-in-out infinite}
+.an .fcp,.an .bnd{animation:fcs 6s ease-in-out infinite}
+@keyframes fcs{0%,40%{opacity:0}60%,88%{opacity:1}100%{opacity:0}}
+.cnt{display:grid;gap:.9rem;padding:1.2rem;border-radius:18px;background:#0b0818cc;border:1px solid #ffffff22}
+.tgs{display:flex;flex-wrap:wrap;gap:.4rem}.tgs span{font-size:.68rem;padding:.3rem .75rem;border-radius:99px;background:#7a14d944;color:#ead9ff}
+.im2{position:relative;overflow:hidden;aspect-ratio:16/8;border-radius:12px;background:linear-gradient(135deg,#7a14d9,#ff7ad9);animation:rise2 6s ease-out infinite}
+.im2::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 40%,#ffffff50 50%,transparent 60%);animation:sheen 3s ease-in-out infinite}
+.ln2 i{display:block;height:8px;margin:.5rem 0;border-radius:4px;background:linear-gradient(90deg,#b36bff,#7a14d9);width:var(--w);animation:type 6s steps(16) infinite}
+.wf{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:.2rem}
+.nd2{padding:.8rem 1rem;border-radius:12px;font-size:.78rem;background:#ffffff10;border:1px solid #ffffff30;animation:lit 6s ease-in-out infinite;animation-delay:calc(var(--i)*1.2s)}
+@keyframes lit{0%,100%{border-color:#ffffff30;box-shadow:none;background:#ffffff10}8%,24%{border-color:#b36bff;box-shadow:0 0 28px #7a14d9;background:#7a14d933}}
+.cn2{position:relative;width:34px;height:2px;background:#ffffff2a;margin:0 .1rem}
+.cn2 b{position:absolute;top:-3px;inset-inline-start:0;width:8px;height:8px;border-radius:50%;background:#fff;box-shadow:0 0 10px #b36bff;animation:run 6s linear infinite;animation-delay:calc(var(--i)*1.2s + .6s)}
+@keyframes run{0%{inset-inline-start:0;opacity:1}12%{inset-inline-start:26px;opacity:1}13%,100%{opacity:0}}
+.prw{margin-top:4.5rem}
+.pr{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;margin-top:1.8rem}
+.st{position:relative;padding:1.5rem;border-radius:18px;background:#ffffff0a;border:1px solid #ffffff1c;transition:transform .35s,border-color .35s}
+.st:hover{transform:translateY(-6px);border-color:var(--violet)}
+.sn{display:block;font-size:2.4rem;font-weight:200;line-height:1;background:linear-gradient(135deg,#b36bff,#7a14d9);-webkit-background-clip:text;background-clip:text;color:transparent}
+.st h4{margin:.8rem 0 .4rem;font-weight:400;font-size:1.1rem}.st p{margin:0;font-size:.86rem;line-height:1.7;color:#c9c6d6}
+.st::after{content:"";position:absolute;top:2.2rem;inset-inline-start:calc(100% - .2rem);width:1.6rem;height:2px;background:linear-gradient(90deg,#b36bff,transparent);animation:hzp 3s ease-in-out infinite}
+.st:last-child::after{display:none}
+@media(max-width:820px){.pr{grid-template-columns:1fr 1fr}.st::after{display:none}}
+@media(max-width:520px){.pr{grid-template-columns:1fr}.stage{padding:.8rem}.tb{padding:.7rem 1rem}}
+
+/* agent builder */
+.aibtn.gh{background:transparent;box-shadow:inset 0 0 0 1px #b36bff;margin-inline-start:.6rem}
+.agent{background:radial-gradient(70% 60% at 8% 0%,#3d0a7a88,transparent 70%),#08070e;color:#fff;overflow:hidden}
+.agent h2{font-size:clamp(2.4rem,5.4vw,4.4rem)}.agent h2 em{color:var(--violet)}.agent .lead{color:#c9c6d6}
+.ag-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.2rem;align-items:start;margin-top:2.4rem}
+.stp{margin-bottom:1.8rem}.stp h4{margin:0 0 .85rem;font-weight:400;font-size:.95rem;display:flex;gap:.7rem;align-items:center}
+.stp h4 b{flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:var(--purple);font-size:.75rem}
+.roles{display:grid;grid-template-columns:1fr 1fr;gap:.7rem}
+.rc{font:inherit;color:#fff;text-align:start;padding:1rem;border-radius:16px;background:#ffffff0a;border:1px solid #ffffff22;cursor:pointer;transition:border-color .3s,background .3s,box-shadow .3s,transform .3s}
+.rc:hover{transform:translateY(-3px);border-color:var(--violet)}
+.rc strong{display:block;font-weight:600;font-size:.9rem;margin-bottom:.3rem}.rc span{display:block;font-size:.76rem;line-height:1.55;color:#b8b6c6}
+.rc[aria-pressed=true]{border-color:var(--violet);background:#7a14d933;box-shadow:0 0 30px -8px #7a14d9}
+.opts{display:flex;flex-wrap:wrap;gap:.5rem}
+.ag-in{font:inherit;font-size:16px;color:#fff;background:#ffffff0d;border:1px solid #ffffff26;border-radius:12px;padding:.7rem 1rem;width:100%;max-width:320px;margin-top:.9rem}.ag-in:focus{outline:0;border-color:var(--violet);box-shadow:0 0 0 3px #7a14d966}
+.pv2{position:sticky;top:90px;padding:1.5rem;border-radius:22px;background:linear-gradient(160deg,#ffffff12,#7a14d922);border:1px solid #b36bff55;box-shadow:0 30px 80px -30px #7a14d9aa;overflow:hidden}
+.pv2::before{content:"";position:absolute;inset:0 0 auto 0;height:2px;background:linear-gradient(90deg,transparent,#b36bff,transparent);transform:translateX(-100%);animation:sheen 4s ease-in-out infinite}
+.hd2{display:flex;gap:1rem;align-items:center}.hd2 b{display:block;font-size:1.2rem;font-weight:600}.hd2 small{color:#d4cfe6;font-size:.75rem}
+.av{position:relative;flex:none;width:64px;height:64px}.av svg{width:100%;height:100%;animation:float 5s ease-in-out infinite}.av i{position:absolute;inset:-4px;border-radius:50%;border:1px solid #b36bff99;animation:ping 3s ease-out infinite}
+.sam{margin:1.2rem 0 .4rem;padding:.75rem 1rem;border-radius:14px;background:#ffffff14;font-size:.86rem;line-height:1.6;animation:cin .5s both}
+.pv2 h5{margin:1.1rem 0 .5rem;font-size:.66rem;letter-spacing:.14em;color:var(--violet);font-weight:400}
+.pv2 .pc{display:flex;flex-wrap:wrap;gap:.4rem}.pv2 .pc span{font-size:.7rem;padding:.3rem .75rem;border-radius:99px;background:#7a14d944;color:#ead9ff;animation:cin .4s both}
+.pv2 ul{list-style:none;margin:0;padding:0}.pv2 li{position:relative;padding:.25rem 0;padding-inline-start:1.1rem;font-size:.82rem;line-height:1.6;color:#d8d6e2}
+.pv2 li::before{content:"";position:absolute;inset-inline-start:0;top:.7rem;width:.4rem;height:.4rem;border-radius:50%;background:var(--violet)}
+.acts2{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.3rem}
+.acts2 button{flex:1;min-width:140px;font:inherit;font-size:.82rem;letter-spacing:.04em;color:#fff;background:var(--purple);border:0;border-radius:99px;padding:.8rem 1rem;cursor:pointer;transition:transform .3s,box-shadow .3s}
+.acts2 button.w{background:#25d366;color:#052b14;font-weight:600}.acts2 button:hover{transform:translateY(-2px);box-shadow:0 8px 24px #7a14d980}
+.pv2 .note{margin:1rem 0 0;font-size:.7rem;line-height:1.6;color:#9a98a8}
+@media(max-width:900px){.ag-grid{grid-template-columns:1fr}.pv2{position:static}}
+@media(max-width:520px){.roles{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -433,15 +530,16 @@ nav.open ~ .fab,nav.open ~ .chat,nav.open ~ .nudge{display:none}
 
 <nav>
 <a class="logo" href="#home" aria-label="Q Growth Engine"><svg><use href="#q"/></svg><span><b>Growth</b> Engine ...</span></a>
-<ul><li><a href="#home">HOME</a></li><li><a href="#about">ABOUT US</a></li><li><a href="#services">SERVICES</a></li><li><a href="#work">WORK</a></li><li><a href="#contact">CONTACT</a></li><li class="lw"><button class="lang" type="button" aria-label="Switch language / تغيير اللغة">العربية</button></li><li><a class="pill" href="#signup" data-su>SIGN UP</a></li></ul>
+<ul><li><a href="#home">HOME</a></li><li><a href="#about">ABOUT US</a></li><li><a href="#services">SERVICES</a></li><li><a href="#ai">AI</a></li><li><a href="#work">WORK</a></li><li><a href="#contact">CONTACT</a></li><li class="lw"><button class="lang" type="button" aria-label="Switch language / تغيير اللغة">العربية</button></li><li><a class="pill" href="#signup" data-su>SIGN UP</a></li></ul>
 <button class="bg" type="button" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
 </nav>
-<div class="mm" id="mm"><a href="#home">HOME</a><a href="#about">ABOUT US</a><a href="#services">SERVICES</a><a href="#work">WORK</a><a href="#contact">CONTACT</a></div>
+<div class="mm" id="mm"><a href="#home">HOME</a><a href="#about">ABOUT US</a><a href="#services">SERVICES</a><a href="#ai">AI</a><a href="#work">WORK</a><a href="#contact">CONTACT</a></div>
 
 <header class="hero" id="home">
 <div>
 <div class="halo"><i class="ring"></i><i class="ring r2"></i><i class="ring r3"></i><svg viewBox="0 0 100 100" role="img" aria-label="Q"><use href="#q"/></svg></div>
 <h1><b>Growth</b> Engine ...</h1>
+<a class="tease" href="#ai"><span class="dot"></span>AI Solutions<span>→</span></a>
 
 </div>
 </header>
@@ -545,6 +643,14 @@ nav.open ~ .fab,nav.open ~ .chat,nav.open ~ .nudge{display:none}
 </div>
 </section>
 
+<section class="ai" id="ai"><div class="wrap blk"><div class="m"><div class="fx fx6"><svg viewBox="0 0 400 400" role="img" aria-label="Artificial intelligence network animation"><defs><radialGradient id="ga"><stop offset="0" stop-color="#b36bff" stop-opacity=".45"/><stop offset="1" stop-color="#b36bff" stop-opacity="0"/></radialGradient></defs><circle cx="200" cy="200" r="190" fill="url(#ga)"/><circle class="rt" cx="200" cy="200" r="172" fill="none" stroke="#b36bff" stroke-opacity=".35" stroke-dasharray="3 9"/><path d="M60 110L150 70M60 110L150 135M60 110L150 200M60 110L150 265M60 110L150 330M60 200L150 70M60 200L150 135M60 200L150 200M60 200L150 265M60 200L150 330M60 290L150 70M60 290L150 135M60 290L150 200M60 290L150 265M60 290L150 330M150 70L250 70M150 70L250 135M150 70L250 200M150 70L250 265M150 70L250 330M150 135L250 70M150 135L250 135M150 135L250 200M150 135L250 265M150 135L250 330M150 200L250 70M150 200L250 135M150 200L250 200M150 200L250 265M150 200L250 330M150 265L250 70M150 265L250 135M150 265L250 200M150 265L250 265M150 265L250 330M150 330L250 70M150 330L250 135M150 330L250 200M150 330L250 265M150 330L250 330M250 70L340 130M250 70L340 200M250 70L340 270M250 135L340 130M250 135L340 200M250 135L340 270M250 200L340 130M250 200L340 200M250 200L340 270M250 265L340 130M250 265L340 200M250 265L340 270M250 330L340 130M250 330L340 200M250 330L340 270" stroke="#b36bff" stroke-opacity=".28" fill="none"/><circle r="3.5" fill="#fff"><animateMotion path="M60 110L150 135L250 200L340 200" dur="3.4s" begin="0.00s" repeatCount="indefinite"/></circle><circle r="3.5" fill="#fff"><animateMotion path="M60 200L150 265L250 265L340 270" dur="3.4s" begin="0.42s" repeatCount="indefinite"/></circle><circle r="3.5" fill="#fff"><animateMotion path="M60 290L150 330L250 330L340 130" dur="3.4s" begin="0.84s" repeatCount="indefinite"/></circle><circle r="3.5" fill="#fff"><animateMotion path="M60 110L150 70L250 135L340 270" dur="3.4s" begin="1.26s" repeatCount="indefinite"/></circle><circle r="3.5" fill="#fff"><animateMotion path="M60 200L150 200L250 70L340 200" dur="3.4s" begin="1.68s" repeatCount="indefinite"/></circle><circle r="3.5" fill="#fff"><animateMotion path="M60 290L150 265L250 200L340 270" dur="3.4s" begin="2.10s" repeatCount="indefinite"/></circle><circle r="3.5" fill="#fff"><animateMotion path="M60 200L150 135L250 330L340 200" dur="3.4s" begin="2.52s" repeatCount="indefinite"/></circle><circle r="3.5" fill="#fff"><animateMotion path="M60 110L150 200L250 265L340 130" dur="3.4s" begin="2.94s" repeatCount="indefinite"/></circle><circle class="nn" cx="60" cy="110" r="7" fill="#b36bff" style="--d:0.00s"/><circle class="nn" cx="60" cy="200" r="7" fill="#b36bff" style="--d:0.25s"/><circle class="nn" cx="60" cy="290" r="7" fill="#b36bff" style="--d:0.50s"/><circle class="nn" cx="150" cy="70" r="7" fill="#b36bff" style="--d:1.25s"/><circle class="nn" cx="150" cy="135" r="7" fill="#b36bff" style="--d:1.50s"/><circle class="nn" cx="150" cy="200" r="7" fill="#b36bff" style="--d:0.00s"/><circle class="nn" cx="150" cy="265" r="7" fill="#b36bff" style="--d:0.25s"/><circle class="nn" cx="150" cy="330" r="7" fill="#b36bff" style="--d:0.50s"/><circle class="nn" cx="250" cy="70" r="7" fill="#b36bff" style="--d:0.75s"/><circle class="nn" cx="250" cy="135" r="7" fill="#b36bff" style="--d:1.00s"/><circle class="nn" cx="250" cy="200" r="7" fill="#b36bff" style="--d:1.25s"/><circle class="nn" cx="250" cy="265" r="7" fill="#b36bff" style="--d:1.50s"/><circle class="nn" cx="250" cy="330" r="7" fill="#b36bff" style="--d:0.00s"/><circle class="nn" cx="340" cy="130" r="10" fill="#fff" stroke="#b36bff" stroke-width="3" style="--d:0.0s"/><circle class="nn" cx="340" cy="200" r="10" fill="#fff" stroke="#b36bff" stroke-width="3" style="--d:0.3s"/><circle class="nn" cx="340" cy="270" r="10" fill="#fff" stroke="#b36bff" stroke-width="3" style="--d:0.6s"/></svg><i class="fc c1">Data</i><i class="fc c2">Automation</i><i class="fc c3">Insights</i><i class="fc c4">Chatbot</i></div></div><div><span class="bdg">Advanced AI Services</span><h2>AI Powered<em>Solutions...</em></h2><p>At Q, we bring artificial intelligence into both technology and marketing, turning data into decisions and decisions into measurable growth. We design AI solutions around your business goals, integrate them with your existing systems, and keep improving them over time.</p></div></div>
+<div class="wrap aic"><div class="ac"><span class="ic">&lt;/&gt;</span><h3>AI in Technology</h3><ul><li>Smart chatbots and virtual assistants for customer service</li><li>Process automation and intelligent workflows</li><li>AI features inside websites and mobile apps (search, recommendations, voice)</li><li>Data analysis, dashboards and predictive insights</li><li>Custom AI integration with your existing systems</li></ul></div><div class="ac"><span class="ic">✦</span><h3>AI in Marketing</h3><ul><li>AI-assisted content creation: copy, visuals and video concepts</li><li>Audience analysis and smart segmentation</li><li>Campaign optimization and automated reporting</li><li>Personalized messaging and customer journeys</li><li>Predictive analytics for leads and conversions</li></ul></div></div>
+<div class="wrap dm"><div class="dmh"><h3>See it in action</h3><p>Illustrations of how our AI solutions can work for your business.</p></div><div class="tabs" role="tablist"><button class="tb on" type="button" data-t="0">Smart Chatbot</button><button class="tb" type="button" data-t="1">Predictive Analytics</button><button class="tb" type="button" data-t="2">AI Content</button><button class="tb" type="button" data-t="3">Automation</button></div><div class="stage"><div class="pn2 on"><div class="cw"><div class="chd"><svg viewBox="0 0 100 100"><use href="#q"/></svg><b>Q</b><i></i></div><div class="bu u" style="--i:0">I need a quote for a new website.</div><div class="bu" style="--i:1">Happy to help! What is your business about?</div><div class="bu u" style="--i:2">An online store for fashion.</div><div class="bu" style="--i:3">Great. I have prepared a summary for our team to contact you.</div></div></div><div class="pn2"><svg class="an" viewBox="0 0 400 220"><g stroke="#ffffff1a"><path d="M20 40H380M20 90H380M20 140H380M20 190H380"/></g><path class="bnd" d="M220 105L270 82L320 66L370 42L370 78L320 92L270 100L220 105Z" fill="#b36bff" fill-opacity=".18"/><path class="al" pathLength="1" d="M20 170L70 150L120 160L170 120L220 105" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path class="fcp" d="M220 105L270 91L320 79L370 60" fill="none" stroke="#b36bff" stroke-width="3" stroke-dasharray="7 7" stroke-linecap="round"/><circle class="nn" cx="220" cy="105" r="7" fill="#b36bff" style="--d:0s"/><text x="30" y="205" font-size="11" fill="#d4cfe6">Actual</text><text x="290" y="205" font-size="11" fill="#d4cfe6">Forecast</text></svg></div><div class="pn2"><div class="cnt"><div class="tgs"><span>Caption</span><span>Visual</span><span>Video idea</span></div><div class="im2"></div><div class="ln2"><i style="--w:92%"></i><i style="--w:70%"></i><i style="--w:84%"></i></div></div></div><div class="pn2"><div class="wf"><div class="nd2" style="--i:0">Trigger</div><span class="cn2"><b style="--i:0"></b></span><div class="nd2" style="--i:1">AI Engine</div><span class="cn2"><b style="--i:1"></b></span><div class="nd2" style="--i:2">Action</div><span class="cn2"><b style="--i:2"></b></span><div class="nd2" style="--i:3">Done</div></div></div></div></div>
+<div class="wrap prw"><h3>How we deliver AI</h3><div class="pr"><div class="st"><span class="sn">01</span><h4>Discover</h4><p>We map your goals, data and processes to find where AI creates real value.</p></div><div class="st"><span class="sn">02</span><h4>Design</h4><p>We shape the solution, models and user experience around your business.</p></div><div class="st"><span class="sn">03</span><h4>Integrate</h4><p>We connect it with your websites, apps and systems securely.</p></div><div class="st"><span class="sn">04</span><h4>Optimize</h4><p>We measure results and keep improving the solution.</p></div></div></div>
+<div class="wrap aif"><p>Every AI solution starts with a clear business goal and ends with results you can measure.</p><a class="aibtn" href="#signup" data-su>Discuss an AI project</a><a class="aibtn gh" href="#agent">Build your AI agent</a></div></section>
+
+<section class="agent" id="agent"><div class="wrap" id="ag"></div></section>
+
 <section class="work" id="work"><div class="wrap" id="wk"></div></section>
 
 <section class="clients" id="clients"><div class="wrap"><h2>Our<em>Clients</em></h2><p class="lead">Trusted by the businesses we’ve had the pleasure of working with.</p></div>
@@ -562,7 +668,7 @@ nav.open ~ .fab,nav.open ~ .chat,nav.open ~ .nudge{display:none}
 <footer>© 2026 Q — Growth Engine ...</footer>
 <script>
 (function(){
-var bar=document.createElement('div');bar.className='bar';document.body.appendChild(bar);
+var bar=document.createElement('div');bar.className='pbar';document.body.appendChild(bar);
 var nav=document.querySelector('nav'),de=document.documentElement;
 [].slice.call(document.querySelectorAll('.about img,.vm img,.svc img,.blk img')).forEach(function(i){var w=document.createElement('div');w.className='imgw';i.parentNode.insertBefore(w,i);w.appendChild(i)});
 var els=[].slice.call(document.querySelectorAll('.imgw,.about .wrap>div>*,.vm .t>*,.svc>h2,.blk>div:not(.m)>*,.web .wrap>*,.contact>*'));
@@ -584,7 +690,7 @@ addEventListener('scroll',on,{passive:true});on();
 <label>EMAIL *<input name="email" type="email" required autocomplete="email"></label>
 <label>PHONE *<input name="phone" type="tel" required autocomplete="tel"></label>
 <label>COMPANY<input name="company" autocomplete="organization"></label>
-<label class="full">SERVICE YOU NEED<select name="service"><option>Creative Design</option><option>Web Design + Development</option><option>Mobile Apps</option><option>Digital Marketing</option><option>Not sure yet</option></select></label>
+<label class="full">SERVICE YOU NEED<select name="service"><option>Creative Design</option><option>Web Design + Development</option><option>Mobile Apps</option><option>Digital Marketing</option><option>AI Solutions</option><option>Not sure yet</option></select></label>
 <label class="full">MESSAGE<textarea name="msg"></textarea></label>
 <button class="go" type="submit">SEND REQUEST</button>
 </form>
@@ -631,7 +737,7 @@ var D=[['Company Profile 2026','الملف التعريفي 2026'],['HOME','ال
 ['Sign','سجّل'],['Up','الآن'],['Tell us about…','أخبرنا عن نشاطك التجاري وسنعاود التواصل معك قريباً.'],
 ['FULL NAME *','الاسم الكامل *'],['EMAIL *','البريد الإلكتروني *'],['PHONE *','رقم الجوال *'],['COMPANY','الشركة'],['SERVICE YOU NEED','الخدمة المطلوبة'],['MESSAGE','الرسالة'],
 ['Creative Design','التصميم الإبداعي'],['Web Design + Development','تصميم وتطوير المواقع'],['Mobile Apps','تطبيقات الجوال'],['Digital Marketing','التسويق الرقمي'],['Not sure yet','لست متأكداً بعد'],
-['Ads','إعلانات'],['Social','سوشيال'],['Content','محتوى'],['ROI','العائد'],['Insight','الرؤية'],['Strategy','الاستراتيجية'],['Experience','التجربة'],['WORK','أعمالنا'],['Clients','عملاؤنا'],['Trusted by the businesses…','يثق بنا الشركاء الذين تشرّفنا بالعمل معهم.'],['WhatsApp','واتساب'],['SEND REQUEST','إرسال الطلب'],['Thank','شكراً'],['you!','لك!'],['Your details are ready…','بياناتك جاهزة. سنفتح واتساب لتُرسلها مباشرة إلى فريقنا.'],['OPEN WHATSAPP','افتح واتساب']];
+['Ads','إعلانات'],['Social','سوشيال'],['Content','محتوى'],['ROI','العائد'],['Insight','الرؤية'],['Strategy','الاستراتيجية'],['Experience','التجربة'],['WORK','أعمالنا'],['Clients','عملاؤنا'],['Trusted by the businesses…','يثق بنا الشركاء الذين تشرّفنا بالعمل معهم.'],['WhatsApp','واتساب'],['AI Powered','حلول'],['Solutions...','الذكاء الاصطناعي...'],['At Q, we bring artificial…','في Q ندمج الذكاء الاصطناعي في التقنية والتسويق معاً، لنحوّل البيانات إلى قرارات، والقرارات إلى نمو قابل للقياس. نصمّم حلول الذكاء الاصطناعي حول أهداف أعمالك، ونربطها بأنظمتك الحالية، ونواصل تطويرها مع الوقت.'],['AI in Technology','الذكاء الاصطناعي في التقنية'],['AI in Marketing','الذكاء الاصطناعي في التسويق'],['Smart chatbots…','مساعدون وروبوتات محادثة ذكية لخدمة العملاء'],['Process automation…','أتمتة العمليات وسير العمل الذكي'],['AI features inside…','ميزات ذكاء اصطناعي داخل المواقع والتطبيقات (بحث وتوصيات وصوت)'],['Data analysis, dashboards…','تحليل البيانات ولوحات المتابعة والتنبؤات'],['Custom AI integration…','ربط حلول الذكاء الاصطناعي المخصصة بأنظمتك الحالية'],['AI-assisted content…','صناعة المحتوى بمساعدة الذكاء الاصطناعي: نصوص وتصاميم وأفكار فيديو'],['Audience analysis…','تحليل الجمهور والتقسيم الذكي للشرائح'],['Campaign optimization…','تحسين الحملات والتقارير الآلية'],['Personalized messaging…','رسائل ورحلات عملاء مخصصة'],['Predictive analytics for leads…','تحليلات تنبؤية للعملاء المحتملين والتحويل'],['Every AI solution starts…','يبدأ كل حل ذكاء اصطناعي بهدف عمل واضح وينتهي بنتائج يمكنك قياسها.'],['Discuss an AI project','ناقش مشروع ذكاء اصطناعي'],['Data','البيانات'],['Automation','الأتمتة'],['Insights','الرؤى'],['Chatbot','شات بوت'],['AI Solutions','حلول الذكاء الاصطناعي'],['AI','الذكاء الاصطناعي'],['Advanced AI Services','خدمات ذكاء اصطناعي متقدمة'],['See it in action','شاهدها وهي تعمل'],['Illustrations of how…','نماذج توضيحية لكيفية عمل حلول الذكاء الاصطناعي لصالح أعمالك.'],['Smart Chatbot','روبوت محادثة ذكي'],['Predictive Analytics','تحليلات تنبؤية'],['AI Content','محتوى بالذكاء الاصطناعي'],['I need a quote…','أحتاج عرض سعر لموقع جديد.'],['Happy to help!…','يسعدني مساعدتك! ما طبيعة نشاطك؟'],['An online store…','متجر إلكتروني للأزياء.'],['Great. I have prepared…','رائع. جهّزت ملخصاً ليتواصل معك فريقنا.'],['Actual','الفعلي'],['Forecast','التوقع'],['Caption','نص المنشور'],['Visual','تصميم'],['Video idea','فكرة فيديو'],['Trigger','المحفّز'],['AI Engine','محرك ذكي'],['Action','الإجراء'],['Done','تم'],['How we deliver AI','كيف نقدّم حلول الذكاء الاصطناعي'],['Discover','الاستكشاف'],['We map your goals…','نحدد أهدافك وبياناتك وعملياتك لنجد أين يصنع الذكاء الاصطناعي قيمة حقيقية.'],['Design','التصميم'],['We shape the solution…','نصمّم الحل والنماذج وتجربة الاستخدام حول أعمالك.'],['Integrate','الربط'],['We connect it…','نربطه بمواقعك وتطبيقاتك وأنظمتك بشكل آمن.'],['Optimize','التحسين'],['We measure results…','نقيس النتائج ونواصل تطوير الحل.'],['Build your AI agent','ابنِ وكيلك الذكي'],['SEND REQUEST','إرسال الطلب'],['Thank','شكراً'],['you!','لك!'],['Your details are ready…','بياناتك جاهزة. سنفتح واتساب لتُرسلها مباشرة إلى فريقنا.'],['OPEN WHATSAPP','افتح واتساب']];
 var ex={},px=[];D.forEach(function(p){var k=p[0];if(k.slice(-1)==='…')px.push([k.slice(0,-1),p[1]]);else ex[k]=p[1]});
 function tr(k){if(Object.prototype.hasOwnProperty.call(ex,k))return ex[k];for(var i=0;i<px.length;i++)if(k.indexOf(px[i][0])===0)return px[i][1];return null}
 var nodes=[],w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT),n;
@@ -711,12 +817,14 @@ var btn=$('aiBtn'),box=$('chat'),log=$('clog'),fm=$('cform'),inp=$('cin'),wab=$(
 function lang(){return document.documentElement.lang==='ar'?1:0}
 var Lr=0,last='',greeted=false,opened=false;
 var UI={t:['Q Assistant','\u0645\u0633\u0627\u0639\u062f Q'],s:['Automated assistant','\u0645\u0633\u0627\u0639\u062f \u0622\u0644\u064a'],p:['Type your question...','\u0627\u0643\u062a\u0628 \u0633\u0624\u0627\u0644\u0643...'],n:['Need help? Ask our assistant','\u062a\u062d\u062a\u0627\u062c \u0645\u0633\u0627\u0639\u062f\u0629\u061f \u0627\u0633\u0623\u0644 \u0645\u0633\u0627\u0639\u062f\u0646\u0627'],pre:['Based on your goal, I would suggest:','\u0628\u0646\u0627\u0621\u064b \u0639\u0644\u0649 \u0647\u062f\u0641\u0643\u060c \u0623\u0642\u062a\u0631\u062d:'],hello:['Hello Q team, ','\u0645\u0631\u062d\u0628\u0627\u064b \u0641\u0631\u064a\u0642 Q\u060c '],ask:['I would like to ask about: ','\u0623\u0648\u062f\u0651 \u0627\u0644\u0627\u0633\u062a\u0641\u0633\u0627\u0631 \u0639\u0646: '],more:['I would like to know more about your services.','\u0623\u0648\u062f\u0651 \u0645\u0639\u0631\u0641\u0629 \u0627\u0644\u0645\u0632\u064a\u062f \u0639\u0646 \u062e\u062f\u0645\u0627\u062a\u0643\u0645.']};
-var A={su:['Start a project','\u0627\u0628\u062f\u0623 \u0645\u0634\u0631\u0648\u0639\u0643'],wa:['Chat on WhatsApp','\u062a\u062d\u062f\u062b \u0639\u0628\u0631 \u0648\u0627\u062a\u0633\u0627\u0628'],work:['View our work','\u0634\u0627\u0647\u062f \u0623\u0639\u0645\u0627\u0644\u0646\u0627']};
-var CH={svc:['Our services','\u062e\u062f\u0645\u0627\u062a\u0646\u0627'],work:['Our work','\u0623\u0639\u0645\u0627\u0644\u0646\u0627'],choose:['Help me choose','\u0633\u0627\u0639\u062f\u0646\u064a \u0641\u064a \u0627\u0644\u0627\u062e\u062a\u064a\u0627\u0631'],contact:['Contact','\u0627\u0644\u062a\u0648\u0627\u0635\u0644'],price:['Pricing','\u0627\u0644\u0623\u0633\u0639\u0627\u0631'],design:['Creative Design','\u0627\u0644\u062a\u0635\u0645\u064a\u0645 \u0627\u0644\u0625\u0628\u062f\u0627\u0639\u064a'],web:['Websites','\u0627\u0644\u0645\u0648\u0627\u0642\u0639'],mobile:['Mobile Apps','\u062a\u0637\u0628\u064a\u0642\u0627\u062a \u0627\u0644\u062c\u0648\u0627\u0644'],marketing:['Digital Marketing','\u0627\u0644\u062a\u0633\u0648\u064a\u0642 \u0627\u0644\u0631\u0642\u0645\u064a'],g1:['Build a brand','\u0628\u0646\u0627\u0621 \u0639\u0644\u0627\u0645\u0629 \u062a\u062c\u0627\u0631\u064a\u0629'],g2:['Launch a website','\u0625\u0637\u0644\u0627\u0642 \u0645\u0648\u0642\u0639'],g3:['Get an app','\u0627\u0644\u062d\u0635\u0648\u0644 \u0639\u0644\u0649 \u062a\u0637\u0628\u064a\u0642'],g4:['Get more customers','\u0627\u0644\u062d\u0635\u0648\u0644 \u0639\u0644\u0649 \u0639\u0645\u0644\u0627\u0621 \u0623\u0643\u062b\u0631']};
+var A={agent:['Build my AI agent','ابنِ وكيلي الذكي'],su:['Start a project','\u0627\u0628\u062f\u0623 \u0645\u0634\u0631\u0648\u0639\u0643'],wa:['Chat on WhatsApp','\u062a\u062d\u062f\u062b \u0639\u0628\u0631 \u0648\u0627\u062a\u0633\u0627\u0628'],work:['View our work','\u0634\u0627\u0647\u062f \u0623\u0639\u0645\u0627\u0644\u0646\u0627']};
+var CH={agent:['Build an AI agent','ابنِ وكيلاً ذكياً'],ai:['AI Solutions','حلول الذكاء الاصطناعي'],svc:['Our services','\u062e\u062f\u0645\u0627\u062a\u0646\u0627'],work:['Our work','\u0623\u0639\u0645\u0627\u0644\u0646\u0627'],choose:['Help me choose','\u0633\u0627\u0639\u062f\u0646\u064a \u0641\u064a \u0627\u0644\u0627\u062e\u062a\u064a\u0627\u0631'],contact:['Contact','\u0627\u0644\u062a\u0648\u0627\u0635\u0644'],price:['Pricing','\u0627\u0644\u0623\u0633\u0639\u0627\u0631'],design:['Creative Design','\u0627\u0644\u062a\u0635\u0645\u064a\u0645 \u0627\u0644\u0625\u0628\u062f\u0627\u0639\u064a'],web:['Websites','\u0627\u0644\u0645\u0648\u0627\u0642\u0639'],mobile:['Mobile Apps','\u062a\u0637\u0628\u064a\u0642\u0627\u062a \u0627\u0644\u062c\u0648\u0627\u0644'],marketing:['Digital Marketing','\u0627\u0644\u062a\u0633\u0648\u064a\u0642 \u0627\u0644\u0631\u0642\u0645\u064a'],g1:['Build a brand','\u0628\u0646\u0627\u0621 \u0639\u0644\u0627\u0645\u0629 \u062a\u062c\u0627\u0631\u064a\u0629'],g2:['Launch a website','\u0625\u0637\u0644\u0627\u0642 \u0645\u0648\u0642\u0639'],g3:['Get an app','\u0627\u0644\u062d\u0635\u0648\u0644 \u0639\u0644\u0649 \u062a\u0637\u0628\u064a\u0642'],g4:['Get more customers','\u0627\u0644\u062d\u0635\u0648\u0644 \u0639\u0644\u0649 \u0639\u0645\u0644\u0627\u0621 \u0623\u0643\u062b\u0631']};
 var G={g1:'design',g2:'web',g3:'mobile',g4:'marketing'};
 var R={
+agent:[['You can design your own AI agent in four steps: choose its role, abilities, channels and style. Our team will then turn your design into a working solution.','يمكنك تصميم وكيلك الذكي بنفسك في أربع خطوات: الدور والقدرات والقنوات والأسلوب. ثم يحوّل فريقنا تصميمك إلى حل يعمل.'],['agent'],['ai','svc']],
+ai:[['AI Solutions: we bring AI into technology (smart chatbots, process automation, AI features in websites and apps, data analysis and integration) and into marketing (content creation, audience analysis, campaign optimization, personalization and predictive analytics).','حلول الذكاء الاصطناعي: ندخل الذكاء الاصطناعي في التقنية (روبوتات محادثة ذكية، أتمتة العمليات، ميزات ذكية في المواقع والتطبيقات، تحليل البيانات والربط) وفي التسويق (صناعة المحتوى، تحليل الجمهور، تحسين الحملات، التخصيص، والتحليلات التنبؤية).'],['su4','wa'],['web','marketing','mobile']],
 hi:[['Hi! I am the Q assistant. Ask me about our services or pick a topic below.','\u0623\u0647\u0644\u0627\u064b! \u0623\u0646\u0627 \u0645\u0633\u0627\u0639\u062f Q. \u0627\u0633\u0623\u0644\u0646\u064a \u0639\u0646 \u062e\u062f\u0645\u0627\u062a\u0646\u0627 \u0623\u0648 \u0627\u062e\u062a\u0631 \u0645\u0648\u0636\u0648\u0639\u0627\u064b \u0645\u0646 \u0627\u0644\u0623\u0633\u0641\u0644.'],[],['svc','work','choose','contact']],
-svc:[['We offer four services: Creative Design, Web Design + Development, Mobile Apps and Digital Marketing. Which one would you like to know about?','\u0646\u0642\u062f\u0651\u0645 \u0623\u0631\u0628\u0639 \u062e\u062f\u0645\u0627\u062a: \u0627\u0644\u062a\u0635\u0645\u064a\u0645 \u0627\u0644\u0625\u0628\u062f\u0627\u0639\u064a\u060c \u062a\u0635\u0645\u064a\u0645 \u0648\u062a\u0637\u0648\u064a\u0631 \u0627\u0644\u0645\u0648\u0627\u0642\u0639\u060c \u062a\u0637\u0628\u064a\u0642\u0627\u062a \u0627\u0644\u062c\u0648\u0627\u0644\u060c \u0648\u0627\u0644\u062a\u0633\u0648\u064a\u0642 \u0627\u0644\u0631\u0642\u0645\u064a. \u0639\u0646 \u0623\u064a\u0651\u064d \u0645\u0646\u0647\u0627 \u062a\u0631\u064a\u062f \u0623\u0646 \u062a\u0639\u0631\u0641\u061f'],[],['design','web','mobile','marketing']],
+svc:[['We offer five services: Creative Design, Web Design + Development, Mobile Apps, Digital Marketing and AI Solutions. Which one would you like to know about?','نقدّم خمس خدمات: \u0627\u0644\u062a\u0635\u0645\u064a\u0645 \u0627\u0644\u0625\u0628\u062f\u0627\u0639\u064a\u060c \u062a\u0635\u0645\u064a\u0645 \u0648\u062a\u0637\u0648\u064a\u0631 \u0627\u0644\u0645\u0648\u0627\u0642\u0639\u060c \u062a\u0637\u0628\u064a\u0642\u0627\u062a \u0627\u0644\u062c\u0648\u0627\u0644\u060c والتسويق الرقمي، وحلول الذكاء الاصطناعي. عن \u0623\u064a\u0651\u064d \u0645\u0646\u0647\u0627 \u062a\u0631\u064a\u062f \u0623\u0646 \u062a\u0639\u0631\u0641\u061f'],[],['design','web','mobile','marketing','ai']],
 design:[['Creative Design: full visual identity, logos and brand guidelines, marketing and advertising materials, UI/UX, social media visuals and corporate profiles.','\u0627\u0644\u062a\u0635\u0645\u064a\u0645 \u0627\u0644\u0625\u0628\u062f\u0627\u0639\u064a: \u0647\u0648\u064a\u0629 \u0628\u0635\u0631\u064a\u0629 \u0645\u062a\u0643\u0627\u0645\u0644\u0629\u060c \u0634\u0639\u0627\u0631\u0627\u062a \u0648\u062f\u0644\u0627\u0626\u0644 \u0639\u0644\u0627\u0645\u0629\u060c \u0645\u0648\u0627\u062f \u062a\u0633\u0648\u064a\u0642\u064a\u0629 \u0648\u0625\u0639\u0644\u0627\u0646\u064a\u0629\u060c UI/UX\u060c \u0645\u062d\u062a\u0648\u0649 \u0627\u0644\u0633\u0648\u0634\u064a\u0627\u0644 \u0645\u064a\u062f\u064a\u0627\u060c \u0648\u0627\u0644\u0645\u0644\u0641\u0627\u062a \u0627\u0644\u062a\u0639\u0631\u064a\u0641\u064a\u0629.'],['su0','wa'],['web','mobile','marketing']],
 web:[['Web Design + Development: fast, secure, responsive websites with custom development, system integration, speed optimization and SEO-ready architecture.','\u062a\u0635\u0645\u064a\u0645 \u0648\u062a\u0637\u0648\u064a\u0631 \u0627\u0644\u0645\u0648\u0627\u0642\u0639: \u0645\u0648\u0627\u0642\u0639 \u0633\u0631\u064a\u0639\u0629 \u0648\u0622\u0645\u0646\u0629 \u0648\u0645\u062a\u062c\u0627\u0648\u0628\u0629 \u0645\u0639 \u062a\u0637\u0648\u064a\u0631 \u0645\u062e\u0635\u0635 \u0648\u062a\u0643\u0627\u0645\u0644 \u0623\u0646\u0638\u0645\u0629 \u0648\u062a\u062d\u0633\u064a\u0646 \u0633\u0631\u0639\u0629 \u0648\u0628\u0646\u064a\u0629 \u062c\u0627\u0647\u0632\u0629 \u0644\u0644\u0633\u064a\u0648.'],['su1','wa'],['design','mobile','marketing']],
 mobile:[['Mobile Apps: custom iOS and Android apps with system and database integration, performance optimization and ongoing support.','\u062a\u0637\u0628\u064a\u0642\u0627\u062a \u0627\u0644\u062c\u0648\u0627\u0644: \u062a\u0637\u0628\u064a\u0642\u0627\u062a \u0645\u062e\u0635\u0635\u0629 \u0644\u0640 iOS \u0648Android \u0645\u0639 \u062a\u0643\u0627\u0645\u0644 \u0627\u0644\u0623\u0646\u0638\u0645\u0629 \u0648\u0642\u0648\u0627\u0639\u062f \u0627\u0644\u0628\u064a\u0627\u0646\u0627\u062a \u0648\u062a\u062d\u0633\u064a\u0646 \u0627\u0644\u0623\u062f\u0627\u0621 \u0648\u062f\u0639\u0645 \u0645\u0633\u062a\u0645\u0631.'],['su2','wa'],['design','web','marketing']],
@@ -730,7 +838,7 @@ start:[['Great! Tell us about your project through the sign-up form, or chat wit
 thanks:[['You are welcome! Anything else I can help with?','\u0627\u0644\u0639\u0641\u0648! \u0647\u0644 \u0647\u0646\u0627\u0643 \u0634\u064a\u0621 \u0622\u062e\u0631 \u0623\u0633\u062a\u0637\u064a\u0639 \u0645\u0633\u0627\u0639\u062f\u062a\u0643 \u0628\u0647\u061f'],[],['svc','work','contact']],
 choose:[['What is your main goal right now?','\u0645\u0627 \u0647\u062f\u0641\u0643 \u0627\u0644\u0631\u0626\u064a\u0633\u064a \u0627\u0644\u0622\u0646\u061f'],[],['g1','g2','g3','g4']],
 fb:[['I am not sure I understood that. Pick a topic below, or talk to our team directly on WhatsApp.','\u0644\u0645 \u0623\u0641\u0647\u0645 \u0633\u0624\u0627\u0644\u0643 \u062a\u0645\u0627\u0645\u0627\u064b. \u0627\u062e\u062a\u0631 \u0645\u0648\u0636\u0648\u0639\u0627\u064b \u0645\u0646 \u0627\u0644\u0623\u0633\u0641\u0644 \u0623\u0648 \u062a\u062d\u062f\u062b \u0645\u0639 \u0641\u0631\u064a\u0642\u0646\u0627 \u0645\u0628\u0627\u0634\u0631\u0629 \u0639\u0628\u0631 \u0648\u0627\u062a\u0633\u0627\u0628.'],['wa'],['svc','work','choose','price']]};
-var K={wa:'whatsapp \u0648\u0627\u062a\u0633 \u0648\u0627\u062a\u0633\u0627\u0628',contact:'contact phone call number address location reach \u062a\u0648\u0627\u0635\u0644 \u0631\u0642\u0645 \u0627\u062a\u0635\u0627\u0644 \u062c\u0648\u0627\u0644 \u0639\u0646\u0648\u0627\u0646 \u0645\u0648\u0642\u0639\u0643\u0645 \u0645\u0643\u0627\u0646\u0643\u0645',price:'price cost quote pricing budget package \u0633\u0639\u0631 \u0627\u0633\u0639\u0627\u0631 \u062a\u0643\u0644\u0641\u0647 \u062a\u0643\u0627\u0644\u064a\u0641 \u0639\u0631\u0636 \u0645\u064a\u0632\u0627\u0646\u064a\u0647 \u0628\u0627\u0642\u0647',work:'portfolio projects examples samples work \u0627\u0639\u0645\u0627\u0644 \u0645\u0634\u0627\u0631\u064a\u0639 \u0646\u0645\u0627\u0630\u062c \u0633\u0627\u0628\u0642\u0647',about:'who about vision mission company \u0645\u0646 \u0627\u0646\u062a\u0645 \u0639\u0646\u0643\u0645 \u0631\u0624\u064a\u0647 \u0631\u0633\u0627\u0644\u062a\u0643\u0645 \u0631\u0633\u0627\u0644\u0647 \u0634\u0631\u0643\u0647',web:'website web landing site store \u0645\u0648\u0642\u0639 \u0645\u0648\u0627\u0642\u0639 \u0648\u064a\u0628 \u0635\u0641\u062d\u0647 \u0635\u0641\u062d\u0627\u062a \u0645\u062a\u062c\u0631',mobile:'app apps mobile ios android application \u062a\u0637\u0628\u064a\u0642 \u062a\u0637\u0628\u064a\u0642\u0627\u062a \u062c\u0648\u0627\u0644 \u0627\u0646\u062f\u0631\u0648\u064a\u062f \u0627\u064a\u0641\u0648\u0646',marketing:'marketing ads advertising seo social campaign leads sales \u062a\u0633\u0648\u064a\u0642 \u0627\u0639\u0644\u0627\u0646 \u0627\u0639\u0644\u0627\u0646\u0627\u062a \u062d\u0645\u0644\u0627\u062a \u062d\u0645\u0644\u0647 \u0633\u0648\u0634\u064a\u0627\u0644 \u0639\u0645\u0644\u0627\u0621 \u0645\u0628\u064a\u0639\u0627\u062a',design:'design logo brand branding identity ui ux creative \u062a\u0635\u0645\u064a\u0645 \u0634\u0639\u0627\u0631 \u0644\u0648\u062c\u0648 \u0647\u0648\u064a\u0647 \u0639\u0644\u0627\u0645\u0647 \u0627\u0628\u062f\u0627\u0639\u064a',svc:'service services offer \u062e\u062f\u0645\u0627\u062a \u062e\u062f\u0645\u0627\u062a\u0643\u0645 \u062a\u0642\u062f\u0645\u0648\u0646',start:'start sign register join project \u0627\u0628\u062f\u0627 \u0627\u0628\u063a\u0649 \u0627\u0631\u064a\u062f \u0645\u0634\u0631\u0648\u0639 \u0633\u062c\u0644 \u062a\u0633\u062c\u064a\u0644',thanks:'thanks thank \u0634\u0643\u0631\u0627 \u0645\u0634\u0643\u0648\u0631 \u064a\u0639\u0637\u064a\u0643',hi:'hi hello hey \u0645\u0631\u062d\u0628\u0627 \u0627\u0644\u0633\u0644\u0627\u0645 \u0647\u0644\u0627 \u0627\u0647\u0644\u0627'};
+var K={agent:'agent agents وكيل وكلاء',ai:'ai chatbot automation artificial intelligence gpt ذكاء الذكاء اصطناعي اتمته اتمتة بوت روبوت',wa:'whatsapp \u0648\u0627\u062a\u0633 \u0648\u0627\u062a\u0633\u0627\u0628',contact:'contact phone call number address location reach \u062a\u0648\u0627\u0635\u0644 \u0631\u0642\u0645 \u0627\u062a\u0635\u0627\u0644 \u062c\u0648\u0627\u0644 \u0639\u0646\u0648\u0627\u0646 \u0645\u0648\u0642\u0639\u0643\u0645 \u0645\u0643\u0627\u0646\u0643\u0645',price:'price cost quote pricing budget package \u0633\u0639\u0631 \u0627\u0633\u0639\u0627\u0631 \u062a\u0643\u0644\u0641\u0647 \u062a\u0643\u0627\u0644\u064a\u0641 \u0639\u0631\u0636 \u0645\u064a\u0632\u0627\u0646\u064a\u0647 \u0628\u0627\u0642\u0647',work:'portfolio projects examples samples work \u0627\u0639\u0645\u0627\u0644 \u0645\u0634\u0627\u0631\u064a\u0639 \u0646\u0645\u0627\u0630\u062c \u0633\u0627\u0628\u0642\u0647',about:'who about vision mission company \u0645\u0646 \u0627\u0646\u062a\u0645 \u0639\u0646\u0643\u0645 \u0631\u0624\u064a\u0647 \u0631\u0633\u0627\u0644\u062a\u0643\u0645 \u0631\u0633\u0627\u0644\u0647 \u0634\u0631\u0643\u0647',web:'website web landing site store \u0645\u0648\u0642\u0639 \u0645\u0648\u0627\u0642\u0639 \u0648\u064a\u0628 \u0635\u0641\u062d\u0647 \u0635\u0641\u062d\u0627\u062a \u0645\u062a\u062c\u0631',mobile:'app apps mobile ios android application \u062a\u0637\u0628\u064a\u0642 \u062a\u0637\u0628\u064a\u0642\u0627\u062a \u062c\u0648\u0627\u0644 \u0627\u0646\u062f\u0631\u0648\u064a\u062f \u0627\u064a\u0641\u0648\u0646',marketing:'marketing ads advertising seo social campaign leads sales \u062a\u0633\u0648\u064a\u0642 \u0627\u0639\u0644\u0627\u0646 \u0627\u0639\u0644\u0627\u0646\u0627\u062a \u062d\u0645\u0644\u0627\u062a \u062d\u0645\u0644\u0647 \u0633\u0648\u0634\u064a\u0627\u0644 \u0639\u0645\u0644\u0627\u0621 \u0645\u0628\u064a\u0639\u0627\u062a',design:'design logo brand branding identity ui ux creative \u062a\u0635\u0645\u064a\u0645 \u0634\u0639\u0627\u0631 \u0644\u0648\u062c\u0648 \u0647\u0648\u064a\u0647 \u0639\u0644\u0627\u0645\u0647 \u0627\u0628\u062f\u0627\u0639\u064a',svc:'service services offer \u062e\u062f\u0645\u0627\u062a \u062e\u062f\u0645\u0627\u062a\u0643\u0645 \u062a\u0642\u062f\u0645\u0648\u0646',start:'start sign register join project \u0627\u0628\u062f\u0627 \u0627\u0628\u063a\u0649 \u0627\u0631\u064a\u062f \u0645\u0634\u0631\u0648\u0639 \u0633\u062c\u0644 \u062a\u0633\u062c\u064a\u0644',thanks:'thanks thank \u0634\u0643\u0631\u0627 \u0645\u0634\u0643\u0648\u0631 \u064a\u0639\u0637\u064a\u0643',hi:'hi hello hey \u0645\u0631\u062d\u0628\u0627 \u0627\u0644\u0633\u0644\u0627\u0645 \u0647\u0644\u0627 \u0627\u0647\u0644\u0627'};
 function nz(s){return s.toLowerCase().replace(/[\u064B-\u0652]/g,'').replace(/[\u0623\u0625\u0622]/g,'\u0627').replace(/\u0629/g,'\u0647').replace(/\u0649/g,'\u064a')}
 var KW={};Object.keys(K).forEach(function(k){KW[k]=nz(K[k]).split(' ')});
 function match(x){var t=nz(x);for(var k in KW){var w=KW[k];for(var i=0;i<w.length;i++){var s=w[i];if(!s)continue;if(/^[a-z]+$/.test(s)?new RegExp('(^|[^a-z])'+s).test(t):t.indexOf(s)>-1)return k}}return 'fb'}
@@ -740,7 +848,7 @@ function el(c,t){var d=document.createElement('div');d.className=c;if(t!==undefi
 function bot(){log.scrollTop=log.scrollHeight}
 function clearOpts(){log.querySelectorAll('.qr,.acts').forEach(function(n){n.remove()})}
 function openSu(i){box.classList.remove('open');su.classList.remove('done');var s=su.querySelector('select');if(i!==undefined&&s)s.selectedIndex=i;if(su.showModal)su.showModal();else su.setAttribute('open','')}
-function act(code){if(code==='wa'){window.open(waUrl(waMsg()),'_blank','noopener')}else if(code==='work'){box.classList.remove('open');var w=$('work');if(w)w.scrollIntoView({behavior:'smooth'})}else{openSu(code.length>2?+code.slice(2):undefined)}}
+function act(code){if(code==='wa'){window.open(waUrl(waMsg()),'_blank','noopener')}else if(code==='work'||code==='agent'){box.classList.remove('open');var w=$(code);if(w)w.scrollIntoView({behavior:'smooth'})}else{openSu(code.length>2?+code.slice(2):undefined)}}
 function reply(key,pre){clearOpts();var ty=el('typ');ty.innerHTML='<i></i><i></i><i></i>';log.appendChild(ty);bot();
 setTimeout(function(){ty.remove();var r=R[key]||R.fb,L=Lr;log.appendChild(el('m b',(pre?pre+'\n\n':'')+r[0][L]));
 if(r[1].length){var a=el('acts');r[1].forEach(function(c){var b=document.createElement('button');b.type='button';b.textContent=A[c.slice(0,2)==='su'?'su':c][L];if(c==='wa')b.className='w';b.addEventListener('click',function(){act(c)});a.appendChild(b)});log.appendChild(a)}
@@ -757,6 +865,59 @@ fm.addEventListener('submit',function(e){e.preventDefault();var v=inp.value.trim
 texts();
 new MutationObserver(texts).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
 setTimeout(function(){if(!opened){nd.classList.add('on');setTimeout(function(){nd.classList.remove('on')},7000)}},6000);
+})();
+</script>
+<script>
+(function(){document.querySelectorAll('.aibtn').forEach(function(a){a.addEventListener('click',function(){var s=document.querySelector('#su select');if(s)s.selectedIndex=4})})})();
+</script>
+<script>
+(function(){var tb=[].slice.call(document.querySelectorAll('.tb')),pn=[].slice.call(document.querySelectorAll('.pn2')),cur=0,t;
+function go(i){cur=i;tb.forEach(function(b,k){b.classList.toggle('on',k===i);b.setAttribute('aria-selected',k===i)});pn.forEach(function(p,k){p.classList.toggle('on',k===i)})}
+tb.forEach(function(b,k){b.addEventListener('click',function(){go(k);clearInterval(t)})});
+t=setInterval(function(){go((cur+1)%tb.length)},8000)})();
+</script>
+<script>
+(function(){
+var root=document.getElementById('ag');if(!root)return;
+var L=0,S={r:0,a:[0,2],c:[0,1],t:0,g:2,n:''};
+var R=[
+{t:['Customer Support','دعم العملاء'],d:['Answers questions around the clock and hands complex cases to your team.','يجيب عن الأسئلة على مدار الساعة ويحوّل الحالات المعقدة إلى فريقك.'],ab:[0,2],m:['Hello! How can I help you today?','أهلاً! كيف أستطيع مساعدتك اليوم؟'],s:[['Knowledge base built from your FAQs and documents','Smart hand-over to a human agent','Conversation analytics'],['قاعدة معرفة من أسئلتك الشائعة ومستنداتك','تحويل ذكي إلى موظف عند الحاجة','تحليلات للمحادثات']]},
+{t:['Sales & Leads','المبيعات والعملاء المحتملون'],d:['Welcomes visitors, qualifies leads and passes them to your sales team.','يستقبل الزوار ويؤهّل العملاء المحتملين ويمررهم لفريق المبيعات.'],ab:[1,6],m:['Welcome! Tell me what you need and I will find the right service for you.','مرحباً بك! أخبرني بما تحتاجه وسأجد لك الخدمة المناسبة.'],s:[['Lead qualification questions','CRM or spreadsheet integration','Instant notification to your sales team'],['أسئلة لتأهيل العملاء المحتملين','ربط مع نظام العملاء أو جدول بيانات','إشعار فوري لفريق المبيعات']]},
+{t:['Marketing Content','المحتوى التسويقي'],d:['Drafts posts, captions and campaign ideas in your brand voice.','يكتب المنشورات والنصوص وأفكار الحملات بصوت علامتك.'],ab:[3,4],m:['Here is a draft post and three headline ideas for your campaign.','هذه مسودة منشور وثلاث أفكار لعناوين حملتك.'],s:[['Brand voice and style guide','Content calendar and approvals','Performance insights'],['صوت العلامة ودليل الأسلوب','تقويم المحتوى ومسار الموافقات','رؤى عن الأداء']]},
+{t:['Operations & Data','العمليات والبيانات'],d:['Collects data, builds reports and alerts you when something needs attention.','يجمع البيانات ويعدّ التقارير وينبّهك عند الحاجة.'],ab:[4,5],m:['Your weekly report is ready, with a summary and key insights.','تقريرك الأسبوعي جاهز مع ملخص وأهم الرؤى.'],s:[['Connection to your data sources','Scheduled reports and alerts','Access control and activity log'],['الربط مع مصادر بياناتك','تقارير وتنبيهات مجدولة','صلاحيات وصول وسجل نشاط']]}];
+var AB=[['Answer FAQs','الإجابة عن الأسئلة الشائعة'],['Capture leads','جمع العملاء المحتملين'],['Book appointments','حجز المواعيد'],['Write content','كتابة المحتوى'],['Analyze data','تحليل البيانات'],['Send reports','إرسال التقارير'],['Follow up customers','متابعة العملاء']];
+var CN=[['Website','الموقع'],['WhatsApp','واتساب'],['Instagram','إنستغرام'],['Email','البريد']];
+var TN=[['Friendly','ودود'],['Professional','احترافي'],['Concise','مختصر']];
+var LG=[['Arabic','العربية'],['English','الإنجليزية'],['Arabic + English','عربي + إنجليزي']];
+var U={b:['Advanced AI Services','خدمات ذكاء اصطناعي متقدمة'],h:['Build Your<em>AI Agent</em>','ابنِ<em>وكيلك الذكي</em>'],lead:['Design your own AI agent in four steps. Choose what it does, where it works and how it speaks, and our team will turn it into a working solution.','صمّم وكيلك الذكي في أربع خطوات: ماذا يفعل، وأين يعمل، وكيف يتحدث، ثم يحوّله فريقنا إلى حل يعمل.'],s1:['Choose a role','اختر الدور'],s2:['Pick its abilities','اختر قدراته'],s3:['Where it works','أين يعمل'],s4:['Style and language','الأسلوب واللغة'],nm:['Agent name (optional)','اسم الوكيل (اختياري)'],dn:['Your AI Agent','وكيلك الذكي'],ha:['ABILITIES','القدرات'],hc:['CHANNELS','القنوات'],hs:['STYLE','الأسلوب'],hr:['RECOMMENDED SETUP','الإعداد المقترح'],rq:['Request this agent','اطلب هذا الوكيل'],wa:['Send on WhatsApp','أرسل عبر واتساب'],nt:['This is a design brief, not a finished product. Our team will review it and propose the best solution for your business.','هذا مخطط تصميم أولي وليس منتجاً جاهزاً. سيراجعه فريقنا ويقترح أفضل حل لأعمالك.'],rb:['AI agent request','طلب وكيل ذكاء اصطناعي'],f:['Name','الاسم'],fr:['Role','الدور'],fa:['Abilities','القدرات'],fc:['Channels','القنوات'],ft:['Tone','الأسلوب'],fl:['Language','اللغة']};
+function Lg(){return document.documentElement.lang==='ar'?1:0}
+function chips(arr,key){return arr.map(function(x,i){return '<button class="chip" type="button" data-'+key+'="'+i+'" aria-pressed="false">'+x[L]+'</button>'}).join('')}
+function shell(){L=Lg();
+var rc=R.map(function(r,i){return '<button class="rc" type="button" data-r="'+i+'" aria-pressed="false"><strong>'+r.t[L]+'</strong><span>'+r.d[L]+'</span></button>'}).join('');
+root.innerHTML='<span class="bdg">'+U.b[L]+'</span><h2>'+U.h[L]+'</h2><p class="lead">'+U.lead[L]+'</p><div class="ag-grid"><div class="ag-l"><div class="stp"><h4><b>1</b>'+U.s1[L]+'</h4><div class="roles">'+rc+'</div></div><div class="stp"><h4><b>2</b>'+U.s2[L]+'</h4><div class="opts">'+chips(AB,'a')+'</div></div><div class="stp"><h4><b>3</b>'+U.s3[L]+'</h4><div class="opts">'+chips(CN,'c')+'</div></div><div class="stp"><h4><b>4</b>'+U.s4[L]+'</h4><div class="opts">'+chips(TN,'t')+'</div><div class="opts" style="margin-top:.6rem">'+chips(LG,'g')+'</div><input class="ag-in" id="agi" maxlength="30" placeholder="'+U.nm[L]+'" aria-label="'+U.nm[L]+'"></div></div><aside class="pv2" id="agp" aria-live="polite"></aside></div>';
+var i=document.getElementById('agi');i.value=S.n;
+i.addEventListener('input',function(){S.n=i.value;var n=document.getElementById('agn');if(n)n.textContent=name()});
+root.querySelector('.ag-l').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;var d=b.dataset;
+if(d.r!==undefined){S.r=+d.r;S.a=R[S.r].ab.slice()}
+else if(d.a!==undefined){tog(S.a,+d.a)}else if(d.c!==undefined){tog(S.c,+d.c)}else if(d.t!==undefined){S.t=+d.t}else if(d.g!==undefined){S.g=+d.g}
+draw()});
+draw()}
+function tog(a,v){var k=a.indexOf(v);if(k>-1){if(a.length>1)a.splice(k,1)}else a.push(v)}
+function name(){return S.n.trim()||U.dn[L]}
+function list(a,src){return a.slice().sort(function(x,y){return x-y}).map(function(i){return src[i][L]})}
+function brief(){var r=R[S.r];return [U.rb[L],U.f[L]+': '+name(),U.fr[L]+': '+r.t[L],U.fa[L]+': '+list(S.a,AB).join(', '),U.fc[L]+': '+list(S.c,CN).join(', '),U.ft[L]+': '+TN[S.t][L],U.fl[L]+': '+LG[S.g][L]].join('\n')}
+function draw(){
+root.querySelectorAll('[data-r]').forEach(function(b){b.setAttribute('aria-pressed',+b.dataset.r===S.r)});
+root.querySelectorAll('[data-a]').forEach(function(b){b.setAttribute('aria-pressed',S.a.indexOf(+b.dataset.a)>-1)});
+root.querySelectorAll('[data-c]').forEach(function(b){b.setAttribute('aria-pressed',S.c.indexOf(+b.dataset.c)>-1)});
+root.querySelectorAll('[data-t]').forEach(function(b){b.setAttribute('aria-pressed',+b.dataset.t===S.t)});
+root.querySelectorAll('[data-g]').forEach(function(b){b.setAttribute('aria-pressed',+b.dataset.g===S.g)});
+var r=R[S.r],sp=function(a){return a.map(function(x,i){return '<span style="animation-delay:'+i*60+'ms">'+x+'</span>'}).join('')};
+document.getElementById('agp').innerHTML='<div class="hd2"><div class="av"><i></i><svg viewBox="0 0 100 100"><use href="#q"/></svg></div><div><b id="agn">'+name().replace(/</g,'&lt;')+'</b><small>'+r.t[L]+'</small></div></div><div class="sam">'+r.m[L]+'</div><h5>'+U.ha[L]+'</h5><div class="pc">'+sp(list(S.a,AB))+'</div><h5>'+U.hc[L]+'</h5><div class="pc">'+sp(list(S.c,CN))+'</div><h5>'+U.hs[L]+'</h5><div class="pc">'+sp([TN[S.t][L],LG[S.g][L]])+'</div><h5>'+U.hr[L]+'</h5><ul>'+r.s[L].map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul><div class="acts2"><button type="button" id="agr">'+U.rq[L]+'</button><button class="w" type="button" id="agw">'+U.wa[L]+'</button></div><p class="note">'+U.nt[L]+'</p>';
+document.getElementById('agr').addEventListener('click',function(){var su=document.getElementById('su');su.classList.remove('done');var s=su.querySelector('select'),m=su.querySelector('textarea');if(s)s.selectedIndex=4;if(m)m.value=brief();if(su.showModal)su.showModal();else su.setAttribute('open','')});
+document.getElementById('agw').addEventListener('click',function(){var w=document.getElementById('waBtn'),n=((w&&w.href||'').match(/wa\.me\/(\d+)/)||[])[1]||'966547161774';window.open('https://wa.me/'+n+'?text='+encodeURIComponent(brief()),'_blank','noopener')})}
+shell();
+new MutationObserver(function(){if(Lg()!==L)shell()}).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
 })();
 </script>
 </body>
